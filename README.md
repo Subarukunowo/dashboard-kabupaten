@@ -1,4 +1,4 @@
-# Portal Resmi Pemerintah Kabupaten Bengkalis
+# Portal Unofficial Pemerintah Kabupaten Bengkalis
 
 Portal informasi dan layanan publik Pemerintah Kabupaten Bengkalis berbasis **Next.js App Router** dengan peta wilayah interaktif berbasis **MapLibre GL**.
 
